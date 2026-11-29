@@ -1,0 +1,524 @@
+.qnu-dashboard,
+.qnu-dashboard * {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.qnu-dashboard {
+  min-height: 100vh;
+  background: #f3f6fa;
+  color: #263447;
+  color-scheme: light;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.qnu-dashboard button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.qnu-topbar {
+  min-height: 92px;
+  background: #07529a;
+  padding: 14px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  color: #fff;
+}
+
+.qnu-brand {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-width: 0;
+}
+
+.qnu-brand-logo {
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  background: white;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.qnu-brand-text h1 {
+  margin: 0 0 4px;
+  color: #fff;
+  font-family: "Segoe UI", Arial, sans-serif !important;
+  font-size: 25px;
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: 0.1px;
+  text-transform: uppercase;
+}
+
+.qnu-brand-text p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #e0edff;
+  letter-spacing: 0.2px;
+}
+
+.qnu-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.qnu-bell-container {
+  position: relative;
+}
+
+.qnu-bell-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 45px;
+  height: 45px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.qnu-bell-button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.qnu-bell-count,
+.qnu-nav-count {
+  background: #dc2626;
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qnu-bell-count {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+}
+
+.qnu-nav-count {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  margin-left: auto;
+}
+
+.qnu-user-display {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: white;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.qnu-logout {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: white;
+  color: #07529a;
+  padding: 11px 15px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.qnu-logout:hover {
+  background: #eaf2ff;
+}
+
+.qnu-notification-panel {
+  position: absolute;
+  z-index: 100;
+  top: calc(100% + 14px);
+  right: 0;
+  width: 355px;
+  max-width: calc(100vw - 24px);
+  padding: 20px;
+  background: white;
+  color: #263447;
+  border: 1px solid #dbe4ef;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(18, 45, 75, 0.18);
+}
+
+.qnu-notification-title,
+.qnu-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qnu-notification-title {
+  color: #07529a;
+  margin-bottom: 17px;
+}
+
+.qnu-notification-title h3 {
+  font-size: 17px;
+  margin: 0;
+}
+
+.qnu-notification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 0;
+  border-top: 1px solid #e4eaf1;
+  border-bottom: 1px solid #e4eaf1;
+}
+
+.qnu-notification-item > svg {
+  color: #07529a;
+  flex-shrink: 0;
+}
+
+.qnu-notification-item strong {
+  font-size: 15px;
+}
+
+.qnu-notification-item p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 6px 0 0;
+}
+
+.qnu-notification-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  margin-top: 15px;
+  border: 0;
+  border-radius: 8px;
+  background: #07529a;
+  color: white;
+  padding: 11px;
+  cursor: pointer;
+}
+
+.qnu-main-layout {
+  display: flex;
+  min-height: calc(100vh - 92px);
+}
+
+.qnu-sidebar {
+  width: 265px;
+  flex-shrink: 0;
+  padding: 22px 12px;
+  background: white;
+  border-right: 1px solid #e1e8f1;
+}
+
+.qnu-sidebar-title,
+.qnu-sidebar-section {
+  margin: 9px 0 10px;
+  padding: 0 13px;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.5px;
+  color: #64748b;
+}
+
+.qnu-sidebar-section {
+  margin-top: 29px;
+}
+
+.qnu-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 13px;
+  margin: 4px 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #334155;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.qnu-nav-item > svg {
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.qnu-nav-item:hover {
+  background: #f0f6ff;
+}
+
+.qnu-nav-item.active {
+  background: #e6f0fc;
+  color: #07529a;
+  font-weight: 700;
+}
+
+.qnu-nav-item.active > svg {
+  color: #07529a;
+}
+
+.qnu-nav-upcoming {
+  cursor: default;
+}
+
+.qnu-nav-upcoming > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.qnu-nav-upcoming small {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.qnu-main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 32px;
+}
+
+.qnu-welcome {
+  margin-bottom: 28px;
+}
+
+.qnu-welcome h2 {
+  margin: 0 0 10px;
+  font-size: 27px;
+  font-weight: 750;
+  color: #07529a;
+}
+
+.qnu-welcome p {
+  margin: 0;
+  font-size: 16px;
+  color: #64748b;
+}
+
+.qnu-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 19px;
+  margin-bottom: 25px;
+}
+
+.qnu-summary-card {
+  background: white;
+  border: 1px solid #dfe7f1;
+  border-radius: 12px;
+  padding: 23px;
+  min-height: 165px;
+  display: flex;
+  flex-direction: column;
+}
+
+.qnu-summary-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.qnu-summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  background: #e9f2fd;
+  color: #07529a;
+  flex-shrink: 0;
+}
+
+.qnu-summary-card strong {
+  margin-top: 12px;
+  font-size: 27px;
+  font-weight: 700;
+  color: #07529a;
+}
+
+.qnu-summary-card small {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.qnu-admin-section,
+.qnu-account-section {
+  padding: 26px;
+  background: white;
+  border: 1px solid #dfe7f1;
+  border-radius: 12px;
+  margin-bottom: 23px;
+}
+
+.qnu-section-heading {
+  color: #07529a;
+}
+
+.qnu-section-heading h3,
+.qnu-admin-section h3 {
+  margin: 0 0 7px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #07529a;
+}
+
+.qnu-section-heading p {
+  margin: 0;
+  font-size: 15px;
+  color: #64748b;
+}
+
+.qnu-admin-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 23px;
+}
+
+.qnu-admin-buttons button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 17px;
+  border: 0;
+  border-radius: 8px;
+  background: #07529a;
+  color: white;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.qnu-admin-buttons button:hover {
+  background: #06447e;
+}
+
+.qnu-admin-buttons .qnu-refresh-button {
+  padding: 12px;
+  background: #e9f2fd;
+  color: #07529a;
+}
+
+.qnu-account-section .qnu-section-heading {
+  margin-bottom: 18px;
+}
+
+.qnu-account-section .qnu-section-heading h3 {
+  margin: 0;
+}
+
+.qnu-account-grid p {
+  margin: 0 0 13px;
+  font-size: 15px;
+}
+
+.qnu-account-grid strong {
+  color: #334155;
+}
+
+.qnu-check-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #e9f2fd;
+  border: 1px solid #cbdff7;
+  border-radius: 8px;
+  color: #07529a;
+  cursor: pointer;
+}
+
+.qnu-role-message {
+  color: #07529a;
+  font-size: 14px;
+}
+
+.qnu-notice-error {
+  color: #b91c1c !important;
+  font-size: 14px;
+}
+
+@media (max-width: 1200px) {
+  .qnu-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .qnu-topbar {
+    flex-wrap: wrap;
+    padding: 14px 18px;
+  }
+
+  .qnu-brand-text h1 {
+    font-size: 20px;
+  }
+
+  .qnu-main-layout {
+    flex-direction: column;
+  }
+
+  .qnu-sidebar {
+    width: 100%;
+    border-right: 0;
+    border-bottom: 1px solid #e1e8f1;
+  }
+
+  .qnu-main-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 550px) {
+  .qnu-brand-logo {
+    width: 53px;
+    height: 53px;
+  }
+
+  .qnu-brand-text h1 {
+    font-size: 17px;
+  }
+
+  .qnu-brand-text p {
+    font-size: 12px;
+  }
+
+  .qnu-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .qnu-user-display {
+    font-size: 13px;
+  }
+}
